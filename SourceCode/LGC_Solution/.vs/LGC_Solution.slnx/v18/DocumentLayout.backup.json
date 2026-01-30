@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|d:\\lgc_leaguecentral_project\\sourcecode\\lgc_solution\\lgc_app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|solutionrelative:lgc_app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|d:\\lgc_leaguecentral_project\\sourcecode\\lgc_solution\\lgc_app\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|solutionrelative:lgc_app\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|d:\\lgc_leaguecentral_project\\sourcecode\\lgc_solution\\lgc_app\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|solutionrelative:lgc_app\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|d:\\lgc_leaguecentral_project\\sourcecode\\lgc_solution\\lgc_app\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|solutionrelative:lgc_app\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|d:\\lgc_leaguecentral_project\\sourcecode\\lgc_solution\\lgc_app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{652FEF3D-5D39-C8C2-2C4D-B8BABE7DA5CE}|LGC_App\\LGC_App.csproj|solutionrelative:lgc_app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\App.xaml",
+              "RelativeDocumentMoniker": "LGC_App\\App.xaml",
+              "ToolTip": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\App.xaml",
+              "RelativeToolTip": "LGC_App\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-27T14:06:38.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Team.cs",
+              "DocumentMoniker": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "LGC_App\\Models\\Team.cs",
+              "ToolTip": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\Models\\Team.cs*",
+              "RelativeToolTip": "LGC_App\\Models\\Team.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:41:32.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player.cs",
+              "DocumentMoniker": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\Models\\Player.cs",
+              "RelativeDocumentMoniker": "LGC_App\\Models\\Player.cs",
+              "ToolTip": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\Models\\Player.cs*",
+              "RelativeToolTip": "LGC_App\\Models\\Player.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:41:18.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "LGC_App\\MainWindow.xaml",
+              "ToolTip": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\MainWindow.xaml",
+              "RelativeToolTip": "LGC_App\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-27T13:56:42.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LGC_App\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\LGC_LeagueCentral_Project\\SourceCode\\LGC_Solution\\LGC_App\\MainWindow.xaml.cs",
+              "RelativeToolTip": "LGC_App\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:56:41.411Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

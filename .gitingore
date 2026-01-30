@@ -1,0 +1,26 @@
+## === Visual Studio Rác ===
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.patch
+*.diff
+
+## === Code Rác (Sinh ra khi Build - Bắt buộc chặn) ===
+## Dùng **/ để tìm tất cả thư mục bin/obj nằm sâu bên trong
+**/bin/
+**/obj/
+
+## === Database Rác ===
+## Chỉ chặn các file log hoặc file data nặng, không chặn file .sql
+Database/*.ldf
+Database/*.mdf
+## Lưu ý: Nếu Khang muốn lưu file Database mẫu lên luôn thì xóa dòng *.mdf đi nhé
+
+## === File tạm của hệ thống ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## === Thư mục Resources ===
+## Thường thì không chặn, nhưng nếu có file tạm của trình chỉnh sửa ảnh thì thêm vào đây
